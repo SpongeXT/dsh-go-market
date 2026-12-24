@@ -3,7 +3,7 @@
   "version": "0.4.7",
   "title": {
     "zh": "水分检测",
-    "en": "Water Check"
+    "en": "Relay Water Check"
   },
   "summary": {
     "zh": "实测中转站提示词缓存寿命（TTL）、审计 token 计费水分与等效倍率，并检测模型指纹是否与标称模型一致；支持 DSH 网页/Go 原生面板、CLI 与 MCP。",
